@@ -1,4 +1,4 @@
-# 🧪 Test Case Generator — Claude Skill
+# 🧪 Test Case Generator - Claude Skill
 
 A Claude AI skill that automatically generates professional QA test cases in Excel (`.xlsx`) from user stories written in the **"As a... I want... So that..."** format.
 
